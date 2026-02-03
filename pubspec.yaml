@@ -1,0 +1,31 @@
+name: flutter_application_4
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/splash.png
+    - assets/images/cir.jpg
+    - assets/images/insideloook.jpg
+    - assets/images/outside.png
+    - assets/images/admin.png
+    - assets/images/registered.png
+    - assets/images/profile.png
+    - assets/images/adminn.jpeg
+
